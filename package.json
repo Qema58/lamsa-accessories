@@ -1,7 +1,7 @@
 {
-  "name": "ghasaq-fashion",
+  "name": "lamsa-accessories",
   "version": "1.0.57",
-  "description": "Ghasaq Fashion - Salla React storefront theme (abaya & fashion boutique)",
+  "description": "Lamsa Accessories - Salla React storefront theme",
   "type": "module",
   "scripts": {
     "dev": "vite dev",
